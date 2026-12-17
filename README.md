@@ -26,6 +26,12 @@ I am an Electronics and Telecommunication Engineering graduate interested in cyb
 - **OSINT & DFIR:** Public-source research, evidence handling and digital forensic fundamentals.
 - **Engineering:** Python automation, Linux, cloud fundamentals and web application development.
 
+## Featured project · AI-assisted SOC reporting
+
+[Run Security Lab Pro](https://github.com/pssecurity1233/security-lab-pro#local-ai-report-for-ssh-activity) · [View a sample report](https://github.com/pssecurity1233/security-lab-pro/blob/main/sample-report.md)
+
+I connected an Isolation Forest model to a Python reporting tool. It compares SSH login patterns with past activity and highlights unusual time windows for analyst review. The demo runs locally on synthetic data.
+
 ## Projects in development
 
 ### SURAKSHAVED ONE
@@ -46,6 +52,10 @@ A defensive lab for studying anomalies in simulated electricity and water system
 | [AyurChain Trace](https://github.com/pssecurity1233/ayurchain-trace) | Role-based web application for traceability workflows |
 | [CDR Analysis](https://github.com/pssecurity1233/CDR) | Case management and analysis using synthetic call records |
 | [Personal Portfolio](https://github.com/pssecurity1233/prathameshshelar.github.io) | Web portfolio and technical project showcase |
+
+## Contribute to a project
+
+Each public project above includes a starter task in its README. Documentation improvements, accessibility checks and tests with synthetic data are welcome.
 
 ## Technical toolkit
 
