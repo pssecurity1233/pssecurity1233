@@ -26,7 +26,17 @@ I am an Electronics and Telecommunication Engineering graduate interested in cyb
 - **OSINT & DFIR:** Public-source research, evidence handling and digital forensic fundamentals.
 - **Engineering:** Python automation, Linux, cloud fundamentals and web application development.
 
-## Selected projects
+## Projects in development
+
+### SURAKSHAVED ONE
+
+An Android prototype that helps people review suspicious links, APKs, QR codes and payment requests. It aims to explain risk indicators and show when evidence is insufficient.
+
+### VAJRA-SHIELD
+
+A defensive lab for studying anomalies in simulated electricity and water systems. It uses synthetic sensor readings to compare normal conditions with drift, outages and communication loss.
+
+## Public repositories
 
 | Project | Focus |
 |---|---|
