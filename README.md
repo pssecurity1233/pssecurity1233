@@ -34,6 +34,7 @@ I am an Electronics and Telecommunication Engineering graduate interested in cyb
 | [HTTP Header Scanner](https://github.com/pssecurity1233/http-header-scanner) | Python utility for HTTP response-header review |
 | [Arcanum Recon](https://github.com/pssecurity1233/arcanum-recon) | Authorized web security research and structured reporting |
 | [AyurChain Trace](https://github.com/pssecurity1233/ayurchain-trace) | Role-based web application for traceability workflows |
+| [CDR Analysis](https://github.com/pssecurity1233/CDR) | Case management and analysis using synthetic call records |
 | [Personal Portfolio](https://github.com/pssecurity1233/prathameshshelar.github.io) | Web portfolio and technical project showcase |
 
 ## Technical toolkit
